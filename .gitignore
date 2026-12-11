@@ -1,0 +1,16 @@
+# Build-Ausgaben und lokale Einstellungen
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+
+# Private Angaben und Signaturschlüssel – nie veröffentlichen
+private-flavor.properties
+Signaturschluessel/
+*.jks
+*.keystore
+*.p12
